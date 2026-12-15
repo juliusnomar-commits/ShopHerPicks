@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/perfume-pins.html",
+      "destination": "/blog.html",
+      "permanent": true
+    }
+  ]
+}
