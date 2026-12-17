@@ -73,3 +73,8 @@ body{font-size:15px}.masthead-inner{padding-top:22px;padding-bottom:18px}.logo{l
 .redesign .selection-method .selection-disclosure{font-size:12px;color:#786f69;margin-top:16px;margin-bottom:0}
 .redesign .selection-method .read-link{white-space:nowrap;font-size:10px}
 @media(max-width:760px){.redesign .fragrance-hero-gallery{height:205px;padding:10px 2px}.redesign .fragrance-hero-gallery img{max-height:185px}.redesign .refined-lede{margin:32px auto 40px}.redesign .selection-method{display:block;margin:0 auto 30px}.redesign .selection-method .read-link{display:inline-block;margin-top:15px}.redesign .pick-photo{height:300px}}
+
+/* Simplified shared masthead */
+.redesign .brand-strip{display:flex;align-items:center;justify-content:center;min-height:91px;padding:18px 24px}
+.redesign .new-nav{flex-wrap:wrap;row-gap:9px}
+@media(max-width:800px){.redesign .brand-strip{min-height:75px;padding:14px 18px}.redesign .new-nav{flex-wrap:nowrap}}
