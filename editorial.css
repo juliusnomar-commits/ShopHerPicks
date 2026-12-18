@@ -81,3 +81,34 @@ body{font-size:15px}.masthead-inner{padding-top:22px;padding-bottom:18px}.logo{l
 
 /* Search-oriented content remains easy to read and crawl */
 .seo-breadcrumb{max-width:1040px;margin:20px auto 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:11px;color:#71665e}.seo-breadcrumb a{text-decoration:underline;text-underline-offset:3px}.seo-guide{max-width:850px;margin:55px auto 35px;padding:40px 0;border-top:1px solid #c8c0b8}.seo-guide h2{font:500 clamp(30px,4vw,42px)/1.2 'Playfair Display',Georgia,serif;letter-spacing:-.035em;margin:13px 0 18px}.seo-guide h3{font:500 23px/1.3 'Playfair Display',Georgia,serif;margin:27px 0 9px}.seo-guide p{font:16px/1.8 Georgia,serif;color:#4f4943;margin:0 0 16px}.seo-guide p a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.seo-guide .guide-end{margin-top:30px;font-size:14px}
+
+
+/* Fragrance article visual cleanup: one continuous cream background. */
+.redesign .article-wrap,
+.redesign .refined-article-head,
+.redesign .refined-lede,
+.redesign .top-picks,
+.redesign .scent-index,
+.redesign .article-body,
+.redesign .selection-method,
+.redesign .seo-guide,
+.redesign .fragrance-hero-gallery,
+.redesign .fragrance-hero-gallery .hero-fragrance,
+.redesign .scent-card-photo,
+.redesign .pick-photo,
+.redesign .pick:nth-of-type(3n+2) .pick-photo,
+.redesign .pick:nth-of-type(3n+3) .pick-photo {
+  background: #faf8f5;
+}
+.redesign .article-wrap {max-width:100%;padding-left:max(18px,calc((100% - 1190px)/2));padding-right:max(18px,calc((100% - 1190px)/2))}
+.redesign .pick-photo,
+.redesign .scent-card-photo {border:0}
+.redesign .pick-photo img,
+.redesign .scent-card-photo img,
+.redesign .fragrance-hero-gallery img {
+  mix-blend-mode:multiply;
+}
+.redesign .top-picks{border:1px solid #ddd8d0}
+.redesign .pick h2{margin-bottom:25px}
+.redesign .pick-photo{margin-bottom:28px}
+.redesign .article-wrap .seo-breadcrumb{display:none}
