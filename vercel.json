@@ -6,5 +6,7 @@
       "permanent": true
     }
   ],
-  "cleanUrls": true
+  "cleanUrls": true,
+  "buildCommand": "node analytics-build.mjs",
+  "outputDirectory": "dist"
 }
