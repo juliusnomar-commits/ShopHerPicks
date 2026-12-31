@@ -1,0 +1,8 @@
+/* New body-care feature cards only; existing fragrance and home styles remain unchanged. */
+.feature-card.bodycare-feature{background:#fff;border:1px solid #e6e2de;min-height:360px}
+.bodycare-feature .bodycare-feature-media{display:flex;align-items:flex-end;justify-content:center;gap:6%;padding:34px 7%;height:360px;min-width:0;background:#fff}
+.bodycare-feature .bodycare-feature-media img{width:27%;height:100%;min-width:0;max-height:285px;object-fit:contain;object-position:bottom;mix-blend-mode:normal;filter:none}
+.bodycare-feature .bodycare-feature-media img:nth-child(2){height:78%}
+.bodycare-feature .bodycare-feature-media img:nth-child(3){height:85%}
+.bodycare-feature+.feature-card{margin-top:24px}
+@media(max-width:740px){.feature-card.bodycare-feature{grid-template-columns:1fr;min-height:0}.bodycare-feature .bodycare-feature-media{height:260px;padding:22px 7%}.bodycare-feature .feature-copy{padding:26px 25px 35px}}

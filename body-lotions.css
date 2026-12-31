@@ -1,0 +1,156 @@
+body.bodycare-page{--paper:#fff;--ink:#272421;--muted:#625c57;--accent:#8d3e4b;--rule:#e4e4e4;--photo:transparent;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+.bodycare-page .bodycare-article *{box-sizing:border-box}
+html:has(body.bodycare-page){scroll-behavior:smooth;scroll-padding-top:24px}
+body.bodycare-page{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans)}
+.bodycare-page .bodycare-article img{display:block;max-width:100%;height:auto}
+.bodycare-page .bodycare-article a{color:inherit;text-decoration:none}
+.bodycare-page .bodycare-article a:hover{color:var(--accent)}
+.bodycare-page .bodycare-article a:focus-visible,.bodycare-page .bodycare-article summary:focus-visible,.bodycare-page .bodycare-article .table-wrap:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.bodycare-page .affiliate{background:#f7f7f7;border-bottom:1px solid var(--rule);padding:7px 16px;text-align:center;font-size:11px;color:#514b47}
+.bodycare-page .bodycare-article .masthead{border-bottom:1px solid var(--ink)}
+.bodycare-page .bodycare-article .masthead-inner{max-width:1280px;margin:auto;padding:22px 30px 18px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.bodycare-page .bodycare-article .logo{font:600 42px/1 var(--serif);letter-spacing:-.065em}
+.bodycare-page .bodycare-article .logo span{color:var(--accent)}
+.bodycare-page .bodycare-article .masthead small{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.bodycare-page .bodycare-article .main-nav{border-top:1px solid var(--rule)}
+.bodycare-page .bodycare-article .main-nav-inner{max-width:1280px;margin:auto;padding:0 30px;display:flex;gap:32px}
+.bodycare-page .bodycare-article .main-nav a{display:flex;align-items:center;min-height:44px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.bodycare-page .bodycare-article{max-width:1280px;padding:0 30px 84px;margin:auto}
+.bodycare-page .bodycare-article .lotion-hero{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:45px;padding:50px 0 38px}
+.bodycare-page .bodycare-article .hero-text{padding:10px 0}
+.bodycare-page .bodycare-article .breadcrumb,.bodycare-page .bodycare-article .crumb-spacer{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.bodycare-page .bodycare-article .hero-text h1{font:500 clamp(46px,5.4vw,76px)/1.04 var(--serif);letter-spacing:-.055em;margin:16px 0 20px}
+.bodycare-page .bodycare-article .dek{color:var(--muted);font-size:18px;max-width:495px;line-height:1.65;margin:0}
+.bodycare-page .bodycare-article .byline{font-size:12px;color:var(--muted);margin:26px 0 0;padding-top:10px;border-top:1px solid var(--rule);max-width:480px}
+.bodycare-page .bodycare-article .jump-link{display:inline-flex;gap:30px;align-items:center;margin-top:15px;min-height:44px;border-bottom:1px solid var(--ink);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.bodycare-page .bodycare-article .hero-gallery{min-height:432px;aspect-ratio:1.12;position:relative;display:flex;justify-content:center;align-items:flex-end;gap:6%;padding:44px 8% 45px;background:transparent;border:0;overflow:hidden}
+.bodycare-page .bodycare-article .hero-product{width:29%;height:90%;display:flex;justify-content:center;align-items:flex-end;position:relative}
+.bodycare-page .bodycare-article .hero-product img{height:100%;max-height:330px;width:auto;max-width:100%;object-fit:contain;object-position:bottom;filter:none}
+.bodycare-page .bodycare-article .hp-1{height:84%}
+.bodycare-page .bodycare-article .hp-2{height:100%;z-index:1}
+.bodycare-page .bodycare-article .hp-3{height:72%}
+.bodycare-page .bodycare-article .lede{border-top:1px solid var(--ink);display:grid;grid-template-columns:1.55fr .85fr;gap:60px;padding:25px 0;margin-bottom:32px}
+.bodycare-page .bodycare-article .lede p{margin:0 0 13px;font:17px/1.75 Georgia,serif}
+.bodycare-page .bodycare-article .lede .disclosure{align-self:start;border-left:2px solid var(--accent);padding-left:15px;font:12px/1.7 var(--sans);color:var(--muted);margin-top:4px}
+.bodycare-page .bodycare-article .rule-title{border-top:1px solid var(--ink);padding:14px 0 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.bodycare-page .bodycare-article .rule-title h2{font:500 clamp(28px,3.2vw,40px)/1.1 var(--serif);letter-spacing:-.035em;margin:0}
+.bodycare-page .bodycare-article .rule-title>a{min-height:44px;display:flex;align-items:center;font-size:12px;font-weight:700;color:var(--accent);white-space:nowrap}
+.bodycare-page .bodycare-article .summary{margin-bottom:49px}
+.bodycare-page .bodycare-article .product-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px 16px}
+.bodycare-page .bodycare-article .product-card{display:block;min-width:0;transition:color .2s}
+.bodycare-page .bodycare-article .tile-photo{height:205px;background:var(--photo);padding:22px;display:flex;align-items:center;justify-content:center;border:0}
+.bodycare-page .bodycare-article .tile-photo img{height:100%;width:100%;object-fit:contain;transition:transform .2s ease}
+.bodycare-page .bodycare-article .product-card:hover img{transform:scale(1.045)}
+.bodycare-page .bodycare-article .tile-content{padding:11px 0 0;display:flex;flex-direction:column;min-height:108px}
+.bodycare-page .bodycare-article .tile-brand{color:var(--muted);font-size:11px;line-height:1.4}
+.bodycare-page .bodycare-article .tile-content strong{font:500 22px/1.22 var(--serif);letter-spacing:-.02em;margin:4px 0 3px}
+.bodycare-page .bodycare-article .tile-scent{font-size:13px;color:var(--muted);line-height:1.4}
+.bodycare-page .bodycare-article .tile-size{font-size:12px;display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;color:var(--muted)}
+.bodycare-page .bodycare-article .tile-size span{font-size:16px;color:var(--accent)}
+.bodycare-page .bodycare-article .tiny{font-size:12px;color:var(--muted);margin:15px 0 0}
+.bodycare-page .bodycare-article .comparison{margin:0 auto 44px}
+.bodycare-page .bodycare-article .table-wrap{overflow-x:auto;border-bottom:1px solid var(--rule)}
+.bodycare-page .bodycare-article table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45;text-align:left}
+.bodycare-page .bodycare-article th,.bodycare-page .bodycare-article td{padding:12px 16px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.bodycare-page .bodycare-article thead th{background:#f7f7f7;text-transform:uppercase;font-size:11px;letter-spacing:.1em;font-weight:700;padding:15px 14px}
+.bodycare-page .bodycare-article tbody th{font-weight:600;min-width:185px}
+.bodycare-page .bodycare-article tbody td:last-child{white-space:nowrap}
+.bodycare-page .bodycare-article tbody tr:last-child th,.bodycare-page .bodycare-article tbody tr:last-child td{border:0}
+.bodycare-page .bodycare-article tbody a:hover{text-decoration:underline}
+.bodycare-page .bodycare-article .content-nav{display:flex;align-items:center;gap:23px;flex-wrap:wrap;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:0 0 50px}
+.bodycare-page .bodycare-article .content-nav a{display:flex;align-items:center;min-height:44px;font-size:13px;font-weight:600;color:var(--accent)}
+.bodycare-page .bodycare-article .all-picks{max-width:1080px;margin:auto}
+.bodycare-page .bodycare-article .section-title{font:500 clamp(32px,4vw,49px)/1.15 var(--serif);letter-spacing:-.04em;margin:0 0 28px}
+.bodycare-page .bodycare-article .lotion-pick{border-top:1px solid var(--rule);padding:38px 0 43px;display:grid;grid-template-columns:minmax(0,39%) minmax(0,1fr);gap:42px;align-items:start;scroll-margin-top:20px}
+.bodycare-page .bodycare-article .pick-image{background:var(--photo);border:0;height:380px;display:flex;align-items:center;justify-content:center;padding:33px}
+.bodycare-page .bodycare-article .pick-image img{height:100%;width:100%;object-fit:contain;transition:transform .2s ease}
+.bodycare-page .bodycare-article .pick-image:hover img{transform:scale(1.03)}
+.bodycare-page .bodycare-article .pick-copy{min-width:0}
+.bodycare-page .bodycare-article .pick-category{display:block;font-size:11px;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.bodycare-page .bodycare-article .pick-copy h3{font:500 clamp(29px,3vw,42px)/1.12 var(--serif);letter-spacing:-.04em;margin:7px 0 11px}
+.bodycare-page .bodycare-article .pick-spec{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--rule);padding:0 0 11px;margin-bottom:16px;font-size:13px;color:var(--muted)}
+.bodycare-page .bodycare-article .pick-copy p{font-size:15px;line-height:1.7;margin:0 0 12px;color:#514b47}
+.bodycare-page .bodycare-article .pick-copy ul{padding-left:17px;margin:14px 0 18px;color:#514b47;font-size:14px;line-height:1.65}
+.bodycare-page .bodycare-article .pick-copy li{margin:6px 0}
+.bodycare-page .bodycare-article .shop-link{min-height:44px;display:inline-flex;align-items:center;justify-content:space-between;gap:32px;padding:10px 19px;background:var(--ink);color:white;font-size:12px;font-weight:700;letter-spacing:.075em;text-transform:uppercase}
+.bodycare-page .bodycare-article .shop-link:hover{color:#fff;background:var(--accent)}
+.bodycare-page .bodycare-article .shop-link span{font-size:17px;line-height:1}
+.bodycare-page .bodycare-article .reading{max-width:810px;margin:22px auto 0}
+.bodycare-page .bodycare-article .reading-section{padding:29px 0 20px;border-top:1px solid var(--rule)}
+.bodycare-page .bodycare-article .reading-section h2{font:500 clamp(30px,3.5vw,40px)/1.15 var(--serif);letter-spacing:-.04em;margin:0 0 17px}
+.bodycare-page .bodycare-article .reading-section h3{font:500 25px/1.3 var(--serif);margin:22px 0 8px}
+.bodycare-page .bodycare-article .reading-section p{margin:0 0 15px;color:#514b47}
+.bodycare-page .bodycare-article .reading-section ul{padding-left:20px;color:#514b47}
+.bodycare-page .bodycare-article .reading-section li{margin-bottom:6px}
+.bodycare-page .bodycare-article .reading-section a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.bodycare-page .bodycare-article .faq-item{border-bottom:1px solid var(--rule);padding:2px 0}
+.bodycare-page .bodycare-article .faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;min-height:48px;align-items:center;gap:15px;font-weight:600}
+.bodycare-page .bodycare-article .faq-item summary::-webkit-details-marker{display:none}
+.bodycare-page .bodycare-article .faq-item summary::after{content:"+";font-size:22px;color:var(--accent);font-weight:400}
+.bodycare-page .bodycare-article .faq-item[open] summary::after{content:"−"}
+.bodycare-page .bodycare-article .faq-item p{font-size:15px;margin-bottom:15px}
+.bodycare-page .bodycare-article .site-footer{border-top:1px solid var(--ink);padding:35px 30px 45px}
+.bodycare-page .bodycare-article .foot-inner{display:flex;justify-content:space-between;gap:40px;max-width:1220px;margin:auto}
+.bodycare-page .bodycare-article .footer-logo{font-size:28px}
+.bodycare-page .bodycare-article .foot-inner p{font-size:12px;color:var(--muted)}
+.bodycare-page .bodycare-article .foot-inner nav{display:flex;gap:20px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.bodycare-page .bodycare-article .foot-inner nav a{min-height:44px;display:flex;align-items:center}
+@media(max-width:850px){.bodycare-page .bodycare-article .lotion-hero{gap:25px}
+.bodycare-page .bodycare-article .hero-gallery{min-height:320px;padding:27px 6%}
+.bodycare-page .bodycare-article .hero-product img{max-height:260px}
+.bodycare-page .bodycare-article .lede{gap:24px}
+.bodycare-page .bodycare-article .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.bodycare-page .bodycare-article .lotion-pick{gap:26px}
+.bodycare-page .bodycare-article .pick-image{height:330px;padding:26px}}
+@media(max-width:650px){.bodycare-page .bodycare-article .masthead-inner{padding:18px}
+.bodycare-page .bodycare-article .masthead small{display:none}
+.bodycare-page .bodycare-article .logo{font-size:32px}
+.bodycare-page .bodycare-article .main-nav-inner{padding:0 18px;gap:25px}
+.bodycare-page .bodycare-article{padding:0 18px 50px}
+.bodycare-page .bodycare-article .lotion-hero{grid-template-columns:1fr;padding:25px 0 24px;gap:21px}
+.bodycare-page .bodycare-article .hero-text{padding:0}
+.bodycare-page .bodycare-article .hero-text h1{font-size:clamp(42px,11vw,56px);margin:14px 0 13px}
+.bodycare-page .bodycare-article .dek{font-size:16px}
+.bodycare-page .bodycare-article .byline{margin-top:15px}
+.bodycare-page .bodycare-article .jump-link{margin-top:6px}
+.bodycare-page .bodycare-article .hero-gallery{min-height:0;aspect-ratio:1.25;padding:24px 7% 25px}
+.bodycare-page .bodycare-article .hero-product{height:100%}
+.bodycare-page .bodycare-article .hero-product img{max-height:235px}
+.bodycare-page .bodycare-article .hp-1{height:86%}
+.bodycare-page .bodycare-article .hp-3{height:72%}
+.bodycare-page .bodycare-article .lede{display:block;padding-top:19px;margin-bottom:24px}
+.bodycare-page .bodycare-article .lede p{font-size:16px}
+.bodycare-page .bodycare-article .lede .disclosure{margin:16px 0 0}
+.bodycare-page .bodycare-article .rule-title h2{font-size:30px}
+.bodycare-page .bodycare-article .rule-title>a{font-size:11px;white-space:normal;text-align:right}
+.bodycare-page .bodycare-article .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:21px 12px}
+.bodycare-page .bodycare-article .tile-photo{height:164px;padding:19px}
+.bodycare-page .bodycare-article .tile-content strong{font-size:20px}
+.bodycare-page .bodycare-article .tile-content{min-height:109px}
+.bodycare-page .bodycare-article .summary{margin-bottom:34px}
+.bodycare-page .bodycare-article .comparison{margin-bottom:28px}
+.bodycare-page .bodycare-article .table-wrap table{min-width:570px}
+.bodycare-page .bodycare-article .content-nav{gap:0 17px;margin-bottom:30px}
+.bodycare-page .bodycare-article .content-nav a{font-size:12px}
+.bodycare-page .bodycare-article .section-title{font-size:34px;margin-bottom:20px}
+.bodycare-page .bodycare-article .lotion-pick{grid-template-columns:1fr;gap:20px;padding:28px 0 32px}
+.bodycare-page .bodycare-article .pick-image{height:280px;padding:26px}
+.bodycare-page .bodycare-article .pick-copy h3{font-size:32px}
+.bodycare-page .bodycare-article .pick-spec{font-size:12px}
+.bodycare-page .bodycare-article .shop-link{width:100%}
+.bodycare-page .bodycare-article .reading-section{padding:23px 0 15px}
+.bodycare-page .bodycare-article .site-footer{padding:27px 18px}
+.bodycare-page .bodycare-article .foot-inner{display:block}
+.bodycare-page .bodycare-article .foot-inner nav{gap:20px}}
+@media(max-width:365px){.bodycare-page .bodycare-article .hero-text h1{font-size:39px}
+.bodycare-page .bodycare-article .tile-photo{height:145px}
+.bodycare-page .bodycare-article .tile-content strong{font-size:18px}
+.bodycare-page .bodycare-article .pick-image{height:245px}}
+@media(prefers-reduced-motion:reduce){html:has(body.bodycare-page){scroll-behavior:auto}
+.bodycare-page .bodycare-article *,.bodycare-page .bodycare-article *::before,.bodycare-page .bodycare-article *::after{transition:none!important}}
+.bodycare-page .bodycare-article .lotion-hero{grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr)}
+.bodycare-page .bodycare-article .hero-text,.bodycare-page .bodycare-article .hero-gallery{min-width:0}
+.bodycare-page .bodycare-article .hero-gallery{width:100%}
+.bodycare-page .bodycare-article .hero-product{min-width:0;flex:0 1 29%}
+@media(max-width:650px){.bodycare-page .bodycare-article .lotion-hero{grid-template-columns:minmax(0,1fr)}}
+body.redesign.bodycare-page{background:#fff;color:#272421} .bodycare-page .new-masthead,.bodycare-page .new-nav{background:#fff} .bodycare-page .bodycare-article{background:#fff} .bodycare-page .bodycare-article .hero-gallery,.bodycare-page .bodycare-article .tile-photo,.bodycare-page .bodycare-article .pick-image{background:transparent;border:0;box-shadow:none}
